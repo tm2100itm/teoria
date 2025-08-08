@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Métodos en POO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white rounded-xl shadow-lg p-8 w-full max-w-2xl">
+        <h1 class="text-3xl font-bold text-center text-indigo-700 mb-2">Guía de Métodos en POO</h1>
+        <p class="text-center text-gray-600 mb-8">Haz clic en cada sección para explorar los conceptos clave de los métodos.</p>
+
+        <!-- Sección: ¿Qué es un Método? -->
+        <div class="mb-4">
+            <button class="w-full text-left bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-3 px-4 rounded-lg flex justify-between items-center transition-colors duration-200" onclick="toggleSection('queEsMetodo')">
+                <span>1. ¿Qué es un Método?</span>
+                <span id="icon-queEsMetodo">+</span>
+            </button>
+            <div id="queEsMetodo" class="hidden mt-2 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                <p class="text-gray-700">Un **método** es una **acción** que un objeto puede hacer. Es como una función que vive dentro de tu objeto.</p>
+                <p class="text-gray-700 mt-2">Pensemos en un personaje de un juego:</p>
+                <ul class="list-disc list-inside mt-2 text-gray-700">
+                    <li>**Características (atributos):** Nombre, vidas, poder.</li>
+                    <li>**Acciones (métodos):** `atacar()`, `saltar()`, `perderVidas()`.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Sección: Cómo se construye un método -->
+        <div class="mb-4">
+            <button class="w-full text-left bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-3 px-4 rounded-lg flex justify-between items-center transition-colors duration-200" onclick="toggleSection('comoSeConstruye')">
+                <span>2. Cómo se construye un método</span>
+                <span id="icon-comoSeConstruye">+</span>
+            </button>
+            <div id="comoSeConstruye" class="hidden mt-2 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                <p class="text-gray-700 mb-4">Imagina que es una receta. La receta tiene 3 partes importantes:</p>
+                <ul class="list-disc list-inside text-gray-700">
+                    <li>**1. Visibilidad (`public` o `private`):** ¿Quién puede usar esta receta?
+                        <ul class="list-circle list-inside ml-4">
+                            <li>`public`: Cualquiera puede usarla.</li>
+                            <li>`private`: Solo la persona que la escribió (la clase) puede usarla.</li>
+                        </ul>
+                    </li>
+                    <li class="mt-2">**2. Lo que devuelve:** ¿Qué resultado obtienes al final?
+                        <ul class="list-circle list-inside ml-4">
+                            <li>`int`, `String`, etc.: Te da un resultado (un número, un texto).</li>
+                            <li>`void`: El método hace algo, pero no te da un resultado.</li>
+                        </ul>
+                    </li>
+                    <li class="mt-2">**3. El nombre y las "ayudas" (parámetros):**
+                        <ul class="list-circle list-inside ml-4">
+                            <li>**Nombre:** Un nombre simple (`sumar`, `saltar`).</li>
+                            <li>**Ayudas (parámetros):** Datos que le das para que funcione.
+                                <ul class="list-square list-inside ml-4">
+                                    <li>`sumar(5, 3)`: Le das dos números, `5` y `3`, para que los sume.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Sección: Sobrecarga de métodos -->
+        <div class="mb-4">
+            <button class="w-full text-left bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-3 px-4 rounded-lg flex justify-between items-center transition-colors duration-200" onclick="toggleSection('sobrecarga')">
+                <span>3. Sobrecarga de métodos</span>
+                <span id="icon-sobrecarga">+</span>
+            </button>
+            <div id="sobrecarga" class="hidden mt-2 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                <p class="text-gray-700">Puedes tener varias recetas con el **mismo nombre**, si usan **ingredientes diferentes**.</p>
+                <p class="text-gray-700 mt-2">**Ejemplo: un método `sumar`**</p>
+                <ul class="list-disc list-inside mt-2 text-gray-700">
+                    <li>Receta 1: `sumar(5, 3)` — Suma 2 números.</li>
+                    <li>Receta 2: `sumar(5, 3, 2)` — Suma 3 números.</li>
+                </ul>
+                <p class="text-gray-700 mt-2">Ambas se llaman `sumar`, pero usan una cantidad diferente de "ayudas" (parámetros). Esto hace que el método sea más flexible.</p>
+            </div>
+        </div>
+
+        <!-- Sección: Ejemplo práctico del Laboratorio -->
+        <div class="mb-4">
+            <button class="w-full text-left bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-3 px-4 rounded-lg flex justify-between items-center transition-colors duration-200" onclick="toggleSection('ejemploPractico')">
+                <span>4. Ejemplo práctico del Laboratorio</span>
+                <span id="icon-ejemploPractico">+</span>
+            </button>
+            <div id="ejemploPractico" class="hidden mt-2 p-4 bg-gray-50 rounded-lg border border-gray-200">
+                <p class="text-gray-700 mb-2">Aquí tienes los métodos del laboratorio explicados de forma sencilla:</p>
+                <div class="mt-4">
+                    <p class="font-semibold">`loseLife()`:</p>
+                    <ul class="list-disc list-inside text-gray-700 ml-4">
+                        <li>**Visibilidad:** `public` (para que puedas usarlo desde fuera).</li>
+                        <li>**Devuelve:** Nada (`void`).</li>
+                        <li>**Acción:** Quita 1 vida. No necesita "ayudas".</li>
+                    </ul>
+                </div>
+                <div class="mt-4">
+                    <p class="font-semibold">`losePower(int damage)`:</p>
+                    <ul class="list-disc list-inside text-gray-700 ml-4">
+                        <li>**Visibilidad:** `public`.</li>
+                        <li>**Devuelve:** Nada (`void`).</li>
+                        <li>**Acción:** Quita poder. **Necesita una "ayuda":** un número (`damage`) que le dice cuánto poder quitar.</li>
+                    </ul>
+                </div>
+                <div class="mt-4">
+                    <p class="font-semibold">`getLife()`:</p>
+                    <ul class="list-disc list-inside text-gray-700 ml-4">
+                        <li>**Visibilidad:** `public`.</li>
+                        <li>**Devuelve:** Un número (`int`).</li>
+                        <li>**Acción:** Te dice cuántas vidas tiene el personaje. No necesita "ayudas".</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleSection(id) {
+            const section = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            section.classList.toggle('hidden');
+            if (section.classList.contains('hidden')) {
+                icon.textContent = '+';
+            } else {
+                icon.textContent = '-';
+            }
+        }
+    </script>
+</body>
+</html>
